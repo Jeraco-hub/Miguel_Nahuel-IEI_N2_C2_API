@@ -37,3 +37,7 @@ Para ejecutar el proyecto se necesita tener instalado Python 3 y las librerías 
 1. Instalar las dependencias desde la terminal:
    ```bash
    python -m pip install -r requirements.txt
+
+2. Ejecutar la aplicación desde la carpeta raíz:
+   ```bash
+   python main.py
